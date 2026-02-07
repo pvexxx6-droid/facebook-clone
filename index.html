@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Facebook – Inicia sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <div class="lado-izquierdo">
+        <h1>facebook</h1>
+        <p>Facebook te ayuda a comunicarte y compartir con las personas que forman parte de tu vida.</p>
+    </div>
+
+    <div class="lado-derecho">
+        <form id="loginForm" class="login">
+            <input 
+                type="text" 
+                id="correo" 
+                placeholder="Correo electrónico o número de teléfono" 
+                required
+            >
+
+            <input 
+                type="password" 
+                id="password" 
+                placeholder="Contraseña" 
+                required
+            >
+
+            <button type="submit">Iniciar sesión</button>
+
+            <a href="#" class="olvidar">¿Olvidaste tu contraseña?</a>
+            <hr>
+            <button type="button" class="crear">Crear cuenta nueva</button>
+        </form>
+
+        <p class="pagina">
+            <strong>Crea una página</strong> para un personaje público, una marca o un negocio.
+        </p>
+    </div>
+</div>
+
+<!-- JAVASCRIPT PARA GUARDAR DATOS -->
+<script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let correo = document.getElementById("correo").value;
+        let password = document.getElementById("password").value;
+
+        // Guardar datos en el navegador (simulación)
+        localStorage.setItem("correoGuardado", correo);
+        localStorage.setItem("passwordGuardado", password);
+
+        alert("Inicio de sesión simulado ✅\nDatos guardados correctamente");
+    });
+</script>
+
+</body>
+</html>
